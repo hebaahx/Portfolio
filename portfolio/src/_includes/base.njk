@@ -8,11 +8,13 @@
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   {% include "partials/header.njk" %}
 
-  <main>
+    <main id="main">
     {{ content | safe }}
-  </main>
+    </main>
 
   {% include "partials/footer.njk" %}
 
