@@ -360,6 +360,36 @@ section {
   }
 }
 
+/* --- Contact --- */
+.contact__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75em;
+  padding: 0.9em 1.5em;
+  border: 1px solid var(--border);
+  border-radius: 99rem;
+  background: var(--surface);
+  font-size: 1.1rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  transition: border-color 0.25s, color 0.25s;
+
+  &::after {
+    content: "→" / "";
+    color: var(--pink);
+    transition: translate 0.25s;
+  }
+
+  &:hover {
+    border-color: var(--pink);
+    color: var(--pink);
+
+    &::after {
+      translate: 0.25em 0;
+    }
+  }
+}
+
 /* --- Footer --- */
 .footer {
   display: flex;
