@@ -28,3 +28,13 @@ title: Home
     </ul>
   </div>
 </section>
+
+<section class="skills" id="skills">
+  <h2 class="section-title">Skills</h2>
+  <p class="skills__intro">Languages, frameworks and tools I have worked with.</p>
+  <ul class="skills__list">
+    {% for skill in skills %}
+      <li class="skills__item">{{ skill }}</li>
+    {% endfor %}
+  </ul>
+</section>
