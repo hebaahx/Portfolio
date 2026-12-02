@@ -7,6 +7,8 @@
   --pink: #F2A7C3;
   --sand: #E8D5C4;
   --lilac: #B8A9C9;
+  --surface: #1C181B;
+  --border: #3A3338;
 
   --header-height: 4.25rem;
 
@@ -183,8 +185,8 @@ section {
   width: min(100%, 26.875rem);
   margin: 0;
   padding: 1.125rem;
-  background: #1C181B;
-  border: 1px solid #3A3338;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 0.875rem;
   box-shadow: 0 0 3.75rem rgb(242 167 195 / 0.25);
   font: 0.8125rem/1.8 ui-monospace, monospace;
@@ -238,6 +240,38 @@ section {
     bottom: 0;
     right: 8%;
   }
+}
+
+/* --- Section title --- */
+.section-title {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.2;
+}
+
+/* --- Skills --- */
+.skills__intro {
+  max-width: 46ch;
+  margin: 0 0 2.5rem;
+  color: var(--muted);
+}
+
+.skills__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__item {
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.875rem;
+  background: var(--surface);
+  font-weight: 500;
+  text-align: center;
 }
 
 /* --- Footer --- */
