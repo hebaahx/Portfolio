@@ -38,3 +38,24 @@ title: Home
     {% endfor %}
   </ul>
 </section>
+
+<section class="projects" id="projects">
+  <h2 class="section-title">Projects I <span class="section-title__accent">worked on</span></h2>
+  <ul class="projects__list">
+    {% for project in projects %}
+      <li class="project-card">
+        <h3 class="project-card__title">{{ project.name }}</h3>
+        <img class="project-card__image" src="{{ project.image }}" alt="{{ project.alt }}" loading="lazy">
+        <div class="project-card__body">
+          <p class="project-card__description">{{ project.description }}</p>
+          <ul class="project-card__tags">
+            {% for tag in project.tags %}
+              <li class="project-card__tag">{{ tag }}</li>
+            {% endfor %}
+          </ul>
+          <a class="project-card__link" href="{{ project.github }}">View {{ project.name }} on GitHub</a>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
