@@ -250,7 +250,7 @@ section {
 }
 
 /* --- Skills --- */
-.skills__intro {
+.section-intro {
   max-width: 46ch;
   margin: 0 0 2.5rem;
   color: var(--muted);
