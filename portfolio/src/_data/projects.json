@@ -5,7 +5,7 @@
     "alt": "Screenshot of the DEPT project",
     "description": "A project for DEPT, built with semantic HTML, CSS and JavaScript.",
     "tags": ["HTML", "CSS", "JavaScript"],
-    "github": "https://github.com/jouw-naam/dept"
+    "github": "https://hebaahx.github.io/the-startup-responsive-interactive-website/"
   },
   {
     "name": "SnappThis",
@@ -13,7 +13,7 @@
     "alt": "Screenshot of the SnappThis project",
     "description": "A project for SnappThis, built with semantic HTML, CSS and JavaScript.",
     "tags": ["HTML", "CSS", "JavaScript"],
-    "github": "https://github.com/jouw-naam/snappthis"
+    "github": "https://hebaahx.github.io/fix-the-flow-interactive-website/main.html"
   },
   {
     "name": "Hypersolid",
@@ -21,7 +21,7 @@
     "alt": "Screenshot of the Hypersolid project",
     "description": "A server-side rendered project for Hypersolid, built with Node.js, Express and Liquid.",
     "tags": ["Node.js", "Express", "Liquid"],
-    "github": "https://github.com/jouw-naam/hypersolid"
+    "github": "https://proof-of-concept-lpgf.onrender.com/"
   },
   {
     "name": "HvanA",
@@ -29,6 +29,6 @@
     "alt": "Screenshot of the HvanA project",
     "description": "A project for HvanA, built with SvelteKit.",
     "tags": ["SvelteKit"],
-    "github": "https://github.com/jouw-naam/hvana"
+    "github": "https://hvameter.netlify.app/"
   }
 ]
