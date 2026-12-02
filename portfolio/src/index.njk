@@ -1,0 +1,30 @@
+---
+layout: base.njk
+title: Home
+---
+
+<section class="hero" id="home">
+  <div class="hero__content">
+    <hgroup class="hero__heading">
+      <h1 class="hero__title">{{ site.name }}</h1>
+      <p class="hero__role">{{ site.role }}</p>
+    </hgroup>
+    <p class="hero__intro">{{ site.intro }}</p>
+    <a class="button button--primary" href="#contact">Hire me</a>
+    <a class="button" href="#projects">View projects</a>
+  </div>
+
+  <div class="hero__visual">
+    <pre class="code-window"><code>const heba = {
+  study: "Frontend Design & Development",
+  school: "HvA",
+  looking: "internship"
+};</code></pre>
+    <ul class="hero__tags">
+      <li class="hero__tag">Svelte</li>
+      <li class="hero__tag">React</li>
+      <li class="hero__tag">CSS</li>
+      <li class="hero__tag">Node.js</li>
+    </ul>
+  </div>
+</section>
